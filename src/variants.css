@@ -1,0 +1,1175 @@
+/* Color and typography studies of the reference landing page. */
+.site-shell[class*="design-"]:not(.is-editing) {
+    --ink: var(--theme-ink);
+    --muted: var(--theme-muted);
+    --accent: var(--theme-ink);
+    --accent-hover: var(--theme-button-hover);
+    --accent-soft: var(--theme-soft);
+    background: var(--theme-bg);
+    color: var(--theme-ink);
+    font-family: var(--theme-body-font);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .site-brand-ente,
+.site-shell[class*="design-"]:not(.is-editing) .about-link,
+.site-shell[class*="design-"]:not(.is-editing) .site-footer a {
+    color: var(--theme-ink);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .site-brand-sign {
+    filter: var(--theme-logo-filter);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .about-link {
+    border-color: var(--theme-border);
+    background: var(--theme-link-bg);
+    font-family: var(--theme-body-font);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-screen::before {
+    border-color: var(--theme-outline);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-screen::after {
+    background: var(--theme-orb);
+}
+
+.site-shell[class*="design-"]:not(.is-editing)
+    .landing-copy
+    h1
+    span:first-child {
+    color: var(--theme-ink);
+    font-family: var(--theme-title-font);
+    font-style: var(--theme-title-style);
+    font-weight: var(--theme-title-weight);
+    letter-spacing: var(--theme-title-spacing);
+}
+
+.site-shell[class*="design-"]:not(.is-editing)
+    .landing-copy
+    h1
+    span:last-child {
+    color: var(--theme-highlight);
+    font-family: var(--theme-accent-font);
+    font-size: var(--theme-accent-size);
+    font-style: var(--theme-accent-style);
+    font-weight: var(--theme-accent-weight);
+    letter-spacing: var(--theme-accent-spacing);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-copy > p,
+.site-shell[class*="design-"]:not(.is-editing) .site-footer {
+    color: var(--theme-muted);
+    font-family: var(--theme-body-font);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload {
+    background: var(--theme-upload);
+    box-shadow: 0 18px 38px var(--theme-shadow);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload:hover,
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload.is-dragging {
+    background: var(--theme-upload);
+    box-shadow: 0 22px 44px var(--theme-shadow);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload-icon {
+    background: var(--theme-soft);
+    color: var(--theme-ink);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload-copy strong,
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload-copy small,
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload .hero-cta {
+    font-family: var(--theme-body-font);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload-copy strong {
+    color: var(--theme-ink);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload-copy small {
+    color: var(--theme-muted);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload .hero-cta {
+    color: var(--theme-button-text);
+    background: var(--theme-button);
+    border-color: var(--theme-button);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .landing-upload .hero-cta:hover {
+    background: var(--theme-button-hover);
+    border-color: var(--theme-button-hover);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .sign-showcase::before {
+    border-color: var(--theme-outline);
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .showcase-page {
+    background: var(--stack-paper);
+    border-color: color-mix(in srgb, var(--stack-paper) 90%, #84745c);
+    box-shadow: none;
+}
+
+.site-shell[class*="design-"]:not(.is-editing) .showcase-signature-text {
+    fill: var(--theme-ink);
+}
+
+.site-shell.design-studio:not(.is-editing) {
+    --theme-bg: #f8eee8;
+    --theme-ink: #3a2826;
+    --theme-muted: #69514a;
+    --theme-highlight: #c35f50;
+    --theme-soft: #f5d9d0;
+    --theme-border: #3a282650;
+    --theme-link-bg: #ffffff28;
+    --theme-outline: #ffffff8c;
+    --theme-orb: #d4695630;
+    --theme-upload: #fffefa;
+    --theme-button: #b84f40;
+    --theme-button-hover: #9f3e32;
+    --theme-button-text: #fff;
+    --theme-back-page: #e8aea0;
+    --theme-back-border: #f1c4ba;
+    --theme-page: #fffdf9;
+    --theme-document-lines: #d7cbc9;
+    --theme-seal: #cfa8a1;
+    --theme-shadow: #6c342b36;
+    --theme-logo-filter: brightness(0);
+    --theme-body-font: Georgia, "Times New Roman", serif;
+    --theme-title-font: Georgia, "Times New Roman", serif;
+    --theme-title-style: normal;
+    --theme-title-weight: 700;
+    --theme-title-spacing: -0.075em;
+    --theme-accent-font: Georgia, "Times New Roman", serif;
+    --theme-accent-size: 1.02em;
+    --theme-accent-style: italic;
+    --theme-accent-weight: 400;
+    --theme-accent-spacing: -0.07em;
+}
+
+.site-shell.design-night:not(.is-editing) {
+    --theme-bg: #1b211e;
+    --theme-ink: #f3f6ec;
+    --theme-muted: #c5d0c4;
+    --theme-highlight: #c7f45e;
+    --theme-soft: #344633;
+    --theme-border: #f3f6ec68;
+    --theme-link-bg: #ffffff12;
+    --theme-outline: #c7f45e50;
+    --theme-orb: #c7f45e1c;
+    --theme-upload: #2d352f;
+    --theme-button: #c7f45e;
+    --theme-button-hover: #acdd46;
+    --theme-button-text: #1b211e;
+    --theme-back-page: #a6ce55;
+    --theme-back-border: #c7f45e;
+    --theme-page: #f4f6ed;
+    --theme-document-lines: #c8cec5;
+    --theme-seal: #8ca881;
+    --theme-shadow: #00000052;
+    --theme-logo-filter: brightness(0) invert(1);
+    --theme-body-font: "Outfit Variable", sans-serif;
+    --theme-title-font: "Space Grotesk", "Outfit Variable", sans-serif;
+    --theme-title-style: normal;
+    --theme-title-weight: 700;
+    --theme-title-spacing: -0.09em;
+    --theme-accent-font: "Space Grotesk", "Outfit Variable", sans-serif;
+    --theme-accent-size: 1.02em;
+    --theme-accent-style: normal;
+    --theme-accent-weight: 700;
+    --theme-accent-spacing: -0.09em;
+}
+
+.site-shell.design-blueprint:not(.is-editing) {
+    --theme-bg: #dceaff;
+    --theme-ink: #182a58;
+    --theme-muted: #465d88;
+    --theme-highlight: #2d5ddc;
+    --theme-soft: #d7e3ff;
+    --theme-border: #2d5ddc70;
+    --theme-link-bg: #ffffff36;
+    --theme-outline: #ffffffa0;
+    --theme-orb: #2d5ddc23;
+    --theme-upload: #ffffff;
+    --theme-button: #2858d7;
+    --theme-button-hover: #1742bb;
+    --theme-button-text: #fff;
+    --theme-back-page: #aec5fa;
+    --theme-back-border: #d7e3ff;
+    --theme-page: #fffefa;
+    --theme-document-lines: #cbd1df;
+    --theme-seal: #a8bae0;
+    --theme-shadow: #2746842c;
+    --theme-logo-filter: brightness(0);
+    --theme-body-font: "Outfit Variable", sans-serif;
+    --theme-title-font: "Outfit Variable", sans-serif;
+    --theme-title-style: normal;
+    --theme-title-weight: 820;
+    --theme-title-spacing: -0.075em;
+    --theme-accent-font: "Figtree Variable", "Outfit Variable", sans-serif;
+    --theme-accent-size: 1.02em;
+    --theme-accent-style: italic;
+    --theme-accent-weight: 700;
+    --theme-accent-spacing: -0.075em;
+}
+
+.site-shell.design-meadow:not(.is-editing) {
+    --theme-bg: #7692ff;
+    --theme-ink: #2a1d46;
+    --theme-muted: #24163c;
+    --theme-highlight: #fbfdff;
+    --theme-soft: #e7ecff;
+    --theme-border: #2a1d4652;
+    --theme-link-bg: #ffffff1c;
+    --theme-outline: #fbfdff1f;
+    --theme-orb: #3f5ed00a;
+    --theme-upload: #fbfdff;
+    --theme-button: #2a1d46;
+    --theme-button-hover: #1b1133;
+    --theme-button-text: #fff;
+    --theme-back-page: #cdbbf4;
+    --theme-back-border: #e2d5fa;
+    --theme-page: #fffefa;
+    --theme-document-lines: #d0ced6;
+    --theme-seal: #b4a6cd;
+    --theme-shadow: #253b8031;
+    --theme-logo-filter: none;
+    --theme-body-font: "Outfit Variable", sans-serif;
+    --theme-title-font: "Outfit Variable", sans-serif;
+    --theme-title-style: normal;
+    --theme-title-weight: 780;
+    --theme-title-spacing: -0.075em;
+    --theme-accent-font: "Gochi Hand", cursive;
+    --theme-accent-size: 1.02em;
+    --theme-accent-style: normal;
+    --theme-accent-weight: 400;
+    --theme-accent-spacing: -0.035em;
+    position: relative;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at 24% 16%, #c3d0ff38, transparent 52%),
+        radial-gradient(ellipse at 12% 86%, #adbeff30, transparent 48%),
+        radial-gradient(ellipse at 80% 48%, #a4b7ff50, transparent 58%),
+        radial-gradient(ellipse at 52% 46%, transparent 40%, #304a9e24 100%),
+        linear-gradient(125deg, #839cff 0%, var(--theme-bg) 45%, #637ee6 100%);
+}
+
+/* Carry the landing page's blue aurora into the signing workspace. */
+.site-shell.design-meadow.is-editing {
+    --ink: #2a1d46;
+    --muted: #526080;
+    --accent: #2a1d46;
+    --accent-hover: #1b1133;
+    --accent-soft: #e7ecff;
+    --line: #d9e1f7;
+    --paper: #fbfdff;
+    background:
+        radial-gradient(ellipse at 22% 12%, #c3d0ff66, transparent 52%),
+        radial-gradient(ellipse at 83% 80%, #a4b7ff75, transparent 58%),
+        linear-gradient(125deg, #839cff 0%, #7692ff 45%, #637ee6 100%);
+}
+
+.site-shell.design-meadow.is-editing .editor-preview .pages {
+    background:
+        radial-gradient(ellipse at 76% 18%, #e1e9ffb8, transparent 60%),
+        linear-gradient(145deg, #ccd8ff, #adbef8);
+}
+
+.site-shell.design-meadow.is-editing .editor-tools .signature-chip,
+.site-shell.design-meadow.is-editing .secondary-button:not(:disabled):hover {
+    background: #f1f4ff;
+}
+
+.site-shell.design-meadow.is-editing .editor-back:hover {
+    background: #d4ddff;
+}
+
+/* Two decorative layers: compositor-only aurora movement and static grain. */
+.site-shell.design-meadow:not(.is-editing)::before,
+.site-shell.design-meadow:not(.is-editing)::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.site-shell.design-meadow:not(.is-editing)::before {
+    inset: -12%;
+    background:
+        radial-gradient(ellipse 44% 40% at 76% 22%, #c3d5ff66, transparent 74%),
+        radial-gradient(ellipse 70% 20% at 64% 76%, #b0c1ff60, transparent 76%),
+        radial-gradient(ellipse 52% 50% at 15% 49%, #4968d54d, transparent 76%),
+        radial-gradient(ellipse 45% 35% at 97% 65%, #5473db40, transparent 78%);
+    opacity: 0.7;
+    transform: translate3d(-1.5%, 0, 0) rotate(-3deg) scale(1.03);
+}
+
+.site-shell.design-meadow:not(.is-editing)::after {
+    inset: 0;
+    background: url("/aurora-grain.svg") repeat;
+    background-size: 180px 180px;
+    opacity: 0.045;
+    mix-blend-mode: soft-light;
+}
+
+.site-shell.design-meadow:not(.is-editing) .sign-showcase {
+    isolation: isolate;
+}
+
+.site-shell.design-meadow:not(.is-editing) .sign-showcase::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -16% -22%;
+    pointer-events: none;
+    background: radial-gradient(
+        ellipse at 56% 47%,
+        #edf2ff94 0%,
+        #ccd9ff57 28%,
+        #b8c9ff26 48%,
+        transparent 72%
+    );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .site-shell.design-meadow:not(.is-editing)::before {
+        animation: meadow-aurora-drift 32s ease-in-out infinite alternate;
+        will-change: transform;
+    }
+}
+
+@keyframes meadow-aurora-drift {
+    from {
+        transform: translate3d(-1.5%, 0, 0) rotate(-3deg) scale(1.03);
+    }
+    to {
+        transform: translate3d(2%, -2%, 0) rotate(3deg) scale(1.06);
+    }
+}
+
+.site-shell.design-meadow:not(.is-editing) .landing-content {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+}
+
+.site-shell.design-meadow:not(.is-editing) .landing-copy {
+    grid-column: 1;
+    grid-row: 1;
+    padding-right: clamp(12px, 2vw, 34px);
+}
+
+.site-shell.design-meadow:not(.is-editing) .sign-showcase {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+@media (max-width: 850px) {
+    .site-shell.design-meadow:not(.is-editing) {
+        background:
+            radial-gradient(ellipse at 78% 63%, #c3d1ff45, transparent 60%),
+            radial-gradient(
+                ellipse at 50% 48%,
+                transparent 45%,
+                #304a9e1a 100%
+            ),
+            linear-gradient(
+                155deg,
+                var(--theme-bg) 18%,
+                #8da5ff 48%,
+                #718cf2 100%
+            );
+    }
+
+    .site-shell.design-meadow:not(.is-editing)::before {
+        background:
+            radial-gradient(
+                ellipse 55% 34% at 80% 64%,
+                #c3d5ff66,
+                transparent 76%
+            ),
+            radial-gradient(
+                ellipse 90% 18% at 18% 84%,
+                #b0c1ff55,
+                transparent 76%
+            ),
+            radial-gradient(
+                ellipse 70% 34% at 45% 14%,
+                #4d6bdd26,
+                transparent 76%
+            );
+    }
+
+    .site-shell.design-meadow:not(.is-editing) .landing-content {
+        grid-template-columns: 1fr;
+    }
+
+    .site-shell.design-meadow:not(.is-editing) .landing-copy,
+    .site-shell.design-meadow:not(.is-editing) .sign-showcase {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .site-shell.design-meadow:not(.is-editing) .landing-copy {
+        padding-right: 0;
+    }
+}
+
+/* Brand color studies: the Meadow layout, typography and document art stay intact. */
+.site-shell.design-meadow.palette-photos:not(.is-editing) {
+    --theme-bg: #15945d;
+    --theme-ink: #103d2d;
+    --theme-muted: #174b35;
+    --theme-highlight: #fff;
+    --theme-soft: #e0f6e9;
+    --theme-upload: #fafffb;
+    --theme-button: #103d2d;
+    --theme-button-hover: #092e20;
+    --theme-shadow: #14573738;
+    --palette-light: #82dbad;
+    --palette-deep: #086d48;
+    --palette-glow: #d8ffe2a8;
+}
+
+.site-shell.design-meadow.palette-auth:not(.is-editing) {
+    --theme-bg: #8462d0;
+    --theme-ink: #2b1b4d;
+    --theme-muted: #37245b;
+    --theme-highlight: #fff;
+    --theme-soft: #ede4fc;
+    --theme-upload: #fdfaff;
+    --theme-button: #2b1b4d;
+    --theme-button-hover: #1e1237;
+    --theme-shadow: #3b246638;
+    --palette-light: #c6a8f5;
+    --palette-deep: #6041ac;
+    --palette-glow: #f1ddffba;
+}
+
+.site-shell.design-meadow.palette-golden:not(.is-editing) {
+    --theme-bg: #f3c86c;
+    --theme-ink: #432d19;
+    --theme-muted: #604628;
+    --theme-highlight: #6b3f16;
+    --theme-soft: #fff0c7;
+    --theme-upload: #fffdf8;
+    --theme-button: #432d19;
+    --theme-button-hover: #2d1e12;
+    --theme-shadow: #75501d30;
+    --palette-light: #ffe3a0;
+    --palette-deep: #e7a748;
+    --palette-glow: #fff7d8c2;
+}
+
+.site-shell.design-meadow.palette-red:not(.is-editing),
+.site-shell.design-meadow.palette-plain-red:not(.is-editing) {
+    --theme-bg: #d13e4a;
+    --theme-ink: #3f1b27;
+    --theme-muted: #582633;
+    --theme-highlight: #fff;
+    --theme-soft: #fce5e6;
+    --theme-upload: #fffbfa;
+    --theme-button: #3f1b27;
+    --theme-button-hover: #2d111b;
+    --theme-shadow: #76243438;
+    --palette-light: #f69192;
+    --palette-deep: #a32535;
+    --palette-glow: #ffe0ddb8;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) {
+    --theme-bg: #005bef;
+    --theme-title-weight: 800;
+    --theme-title-spacing: -0.045em;
+    --theme-accent-spacing: -0.045em;
+    --theme-ink: #09264e;
+    --theme-muted: #375478;
+    --theme-highlight: #f7fbff;
+    --theme-soft: #e3eeff;
+    --theme-upload: #f7fbff;
+    --theme-button: #09264e;
+    --theme-button-hover: #061d3c;
+    --theme-shadow: #05285b38;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy h1 span:first-child,
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy > p,
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-footer {
+    color: #f7fbff;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy h1 span:first-child {
+    word-spacing: 0.025em;
+}
+
+/* Swap the two hero heading colors without changing either font or layout. */
+.site-shell.design-meadow:not(.is-editing) .landing-copy h1 span:first-child {
+    color: #fff;
+}
+
+.site-shell.design-meadow:not(.is-editing) .landing-copy h1 span:last-child {
+    color: var(--theme-ink);
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy h1 span:last-child {
+    color: #ffe17b;
+}
+
+.site-shell.design-meadow[class*="palette-"]:not(.is-editing) {
+    background:
+        radial-gradient(ellipse at 24% 16%, #ffffff38, transparent 52%),
+        radial-gradient(ellipse at 12% 86%, #ffffff24, transparent 48%),
+        radial-gradient(ellipse at 80% 48%, var(--palette-light), transparent 58%),
+        radial-gradient(ellipse at 52% 46%, transparent 40%, #17142a1a 100%),
+        linear-gradient(125deg, var(--palette-light) 0%, var(--theme-bg) 48%, var(--palette-deep) 100%);
+}
+
+.site-shell.design-meadow[class*="palette-"]:not(.is-editing)::before {
+    background:
+        radial-gradient(ellipse 44% 40% at 76% 22%, var(--palette-glow), transparent 74%),
+        radial-gradient(ellipse 70% 20% at 64% 76%, #ffffff45, transparent 76%),
+        radial-gradient(ellipse 52% 50% at 15% 49%, var(--palette-deep), transparent 76%);
+    opacity: 0.48;
+}
+
+.site-shell.design-meadow[class*="palette-"]:not(.is-editing) .sign-showcase::after {
+    background: radial-gradient(ellipse at 56% 47%, var(--palette-glow), transparent 72%);
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) {
+    --landing-pattern: url("/sign-doodle-pattern.svg?v=3") center top / 650px auto repeat;
+    display: grid;
+    grid-template-rows: auto minmax(min-content, 1fr);
+    padding: 25px 4.2% 20px;
+    overflow: hidden auto;
+    background: var(--theme-bg);
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing)::before {
+    inset: 0;
+    background: var(--landing-pattern);
+    opacity: 0.5;
+    transform: none;
+    animation: none;
+    will-change: auto;
+}
+
+.site-shell.design-meadow.palette-electric .landing-pattern-spotlight {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    pointer-events: none;
+    background: var(--landing-pattern);
+    -webkit-mask-image: radial-gradient(
+        circle 255px at var(--pattern-pointer-x, -300px) var(--pattern-pointer-y, -300px),
+        #000 0%,
+        #000 18%,
+        transparent 100%
+    );
+    mask-image: radial-gradient(
+        circle 255px at var(--pattern-pointer-x, -300px) var(--pattern-pointer-y, -300px),
+        #000 0%,
+        #000 18%,
+        transparent 100%
+    );
+    opacity: 0;
+    transition: opacity 220ms ease-out;
+}
+
+.site-shell.design-meadow.palette-electric.has-pattern-pointer .landing-pattern-spotlight {
+    opacity: 1;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-screen {
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    padding: 0;
+    grid-template-rows: minmax(min-content, 1fr) auto;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-header {
+    height: 37px;
+    padding: 0;
+    justify-content: center;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-brand {
+    align-self: flex-start;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: -4px;
+    padding: 8px 12px 4px;
+    border-radius: 16px;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-brand-ente {
+    width: 64px;
+    height: 20px;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-brand-tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 24px;
+    margin: 3px 0 0 17px;
+    border-radius: 8px;
+    background: #0077ff;
+    transform: rotate(-4deg);
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-brand-sign {
+    width: 50px;
+    height: 25px;
+    margin: 0;
+    transform: none;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-content {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    place-items: center;
+    gap: 0;
+    padding-block: 24px;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy {
+    width: min(58%, 530px);
+    padding: 0;
+    transform: none;
+    text-align: center;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy h1 {
+    font-size: clamp(41px, 7.5vw, 77px);
+    line-height: 0.91;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy h1 span:last-child {
+    margin-top: 0.14em;
+    font-size: 1.03em;
+    line-height: 0.9;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy > p {
+    max-width: 34ch;
+    margin: 19px auto 23px;
+    font-family: "Figtree Variable", system-ui, sans-serif;
+    font-size: clamp(14px, 1.85vw, 18px);
+    line-height: 1.45;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload {
+    width: 100%;
+    min-height: 73px;
+    margin: 0;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 22px;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload-icon {
+    width: 42px;
+    height: 42px;
+    color: var(--theme-ink);
+}
+
+.landing-upload-icon svg,
+.landing-privacy svg {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload-copy strong {
+    font-size: clamp(13px, 1.9vw, 17px);
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload-copy small {
+    font-size: clamp(11px, 1.4vw, 13px);
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload .hero-cta {
+    min-height: 46px;
+    padding-inline: clamp(10px, 1.8vw, 20px);
+    border-radius: 15px;
+    font-size: clamp(11px, 1.5vw, 14px);
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy > .landing-privacy {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin: 15px auto 0;
+    color: #edf5ff;
+    font-size: clamp(11px, 1.5vw, 13px);
+    line-height: 1.35;
+}
+
+.landing-privacy svg {
+    width: 14px;
+    height: 14px;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-footer {
+    display: flex;
+    justify-content: center;
+    padding-top: 4px;
+    font-size: 11px;
+    color: #e8f1ff;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload:focus-visible,
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-brand:focus-visible {
+    outline-color: #f7fbff;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-screen::before,
+.site-shell.design-meadow.palette-electric:not(.is-editing) .landing-screen::after {
+    display: none;
+}
+
+.landing-papers {
+    position: absolute;
+    inset: 0;
+    container-type: inline-size;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.landing-paper {
+    position: absolute;
+    display: block;
+    border-radius: 22px;
+    background: #fcf2df;
+    object-fit: cover;
+}
+
+.landing-paper-warm {
+    top: -19px;
+    left: -35px;
+    width: clamp(184.32px, 30cqw, 384px);
+    aspect-ratio: 4 / 3;
+    border-radius: 0 0 22px 0;
+    transform-origin: top left;
+    rotate: -8deg;
+    object-position: center bottom;
+}
+
+.landing-paper-blue {
+    top: calc(9% - 7px);
+    right: -68px;
+    width: clamp(161.28px, 26.25cqw, 336px);
+    aspect-ratio: 7 / 10;
+    transform-origin: top right;
+    rotate: 18deg;
+}
+
+.landing-paper-rose {
+    bottom: -41px;
+    left: calc(5% + 5px);
+    width: clamp(176.64px, 28.75cqw, 368px);
+    aspect-ratio: 23 / 16;
+    transform-origin: bottom left;
+    rotate: 16deg;
+    object-position: center 67%;
+}
+
+@container (max-width: 900px) {
+    .landing-paper-warm {
+        top: -35px;
+        left: -51px;
+    }
+
+    .landing-paper-blue {
+        top: calc(6% - 7px);
+        right: -100px;
+    }
+
+    .landing-paper-rose {
+        bottom: -57px;
+        left: -27px;
+    }
+}
+
+@container (max-width: 560px) {
+    .landing-paper-warm {
+        top: -39px;
+        left: -94px;
+        width: clamp(155px, 47.26cqw, 184.32px);
+        object-position: center 82%;
+    }
+
+    .landing-paper-blue {
+        top: 27px;
+        right: -104px;
+        width: clamp(135px, 41.35cqw, 161.28px);
+    }
+
+    .landing-paper-rose {
+        bottom: -51px;
+        left: -64px;
+        width: clamp(150px, 45.29cqw, 176.64px);
+        object-position: center 92%;
+    }
+}
+
+@media (max-width: 630px) {
+    .site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy {
+        width: 100%;
+    }
+
+    .site-shell.design-meadow.palette-electric:not(.is-editing) .landing-copy h1 {
+        font-size: clamp(36px, 8.7vw, 58px);
+    }
+
+    .site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload {
+        min-height: 63px;
+        gap: 7px;
+    }
+
+    .site-shell.design-meadow.palette-electric:not(.is-editing) .landing-upload-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .site-shell.design-meadow.palette-electric:not(.is-editing) .site-footer {
+        padding-bottom: 14px;
+    }
+}
+
+@media (max-width: 850px) {
+    .site-shell.design-meadow[class*="palette-"]:not(.palette-electric):not(.is-editing) {
+        background:
+            radial-gradient(ellipse at 78% 63%, var(--palette-glow), transparent 60%),
+            linear-gradient(155deg, var(--palette-light), var(--theme-bg) 48%, var(--palette-deep));
+    }
+}
+
+@media (hover: none), (pointer: coarse) {
+    .site-shell.design-meadow.palette-electric .landing-pattern-spotlight {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-shell.design-meadow.palette-electric .landing-pattern-spotlight {
+        transition: none;
+    }
+}
+
+/* Keep the wordmark white while the script matches "your way." */
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-brand-ente {
+    color: #f7fbff;
+}
+
+.site-shell.design-meadow.palette-electric:not(.is-editing) .site-brand-sign {
+    filter: brightness(0) saturate(100%) invert(89%) sepia(48%) saturate(573%) hue-rotate(338deg) brightness(103%) contrast(101%);
+}
+
+.site-shell.design-meadow.palette-plain-red:not(.is-editing) {
+    background: #d13e4a;
+}
+
+.site-shell.design-meadow.palette-plain-red:not(.is-editing)::before,
+.site-shell.design-meadow.palette-plain-red:not(.is-editing)::after,
+.site-shell.design-meadow.palette-plain-red:not(.is-editing) .sign-showcase::after {
+    display: none;
+}
+
+/* Carry Electric Blue through PDF loading, signing, and download. */
+.site-shell.design-meadow.palette-electric.is-editing {
+    --ink: #092b58;
+    --muted: #405f86;
+    --accent: #092b58;
+    --accent-hover: #061d3c;
+    --accent-soft: #e2efff;
+    --canvas: #91c0ff;
+    --paper: #f7fbff;
+    --line: #c8daf3;
+    background:
+        radial-gradient(ellipse at 22% 12%, #d8eaffa8, transparent 52%),
+        radial-gradient(ellipse at 83% 80%, #68a8f480, transparent 58%),
+        linear-gradient(125deg, #a9d0ff 0%, #91c0ff 45%, #70a8f2 100%);
+}
+
+.site-shell.design-meadow.palette-electric.is-editing .editor-preview .pages {
+    background:
+        radial-gradient(ellipse at 76% 18%, #f2f8ff, transparent 60%),
+        linear-gradient(145deg, #dceaff, #b6d2f6);
+}
+
+.site-shell.design-meadow.palette-electric.is-editing .editor-tools .signature-chip,
+.site-shell.design-meadow.palette-electric.is-editing .secondary-button:not(:disabled):hover {
+    background: #eaf4ff;
+}
+
+.site-shell.design-meadow.palette-electric.is-editing .preview-sign-button {
+    border-color: #076ae2;
+    background: #076ae2;
+    color: #fff;
+}
+
+.site-shell.design-meadow.palette-electric.is-editing .preview-sign-button:not(:disabled):hover {
+    border-color: #0552b6;
+    background: #0552b6;
+}
+
+.site-shell.design-meadow.palette-electric.is-editing .preview-sign-button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.site-shell.design-meadow.palette-electric.is-editing .editor-back:hover {
+    background: #c9def9;
+}
+
+.site-shell.design-meadow.palette-electric .pdf-opening-overlay,
+.site-shell.design-meadow.palette-electric .download-success-overlay {
+    background:
+        radial-gradient(ellipse at 22% 12%, #d8eaffa8, transparent 52%),
+        radial-gradient(ellipse at 83% 80%, #68a8f480, transparent 58%),
+        linear-gradient(125deg, #a9d0ff 0%, #91c0ff 45%, #70a8f2 100%);
+    color: #092b58;
+}
+
+.site-shell.design-meadow.palette-electric .pdf-opening-progress {
+    background: #092b5833;
+}
+
+.site-shell.design-meadow.palette-electric .pdf-opening-progress span {
+    background: #076ae2;
+}
+
+.site-shell.design-meadow.palette-electric .pdf-opening-scan {
+    border-bottom-color: #076ae2;
+    background: linear-gradient(transparent, #076ae233);
+    box-shadow: 0 6px 12px #076ae224;
+}
+
+.site-shell.design-meadow.palette-electric .pdf-opening-back-page,
+.site-shell.design-meadow.palette-electric .download-success-art::before {
+    border-color: #bfd6f5;
+    background: #dceaff;
+}
+
+.site-shell.design-meadow.palette-electric .download-success-content {
+    color: #092b58;
+}
+
+.site-shell.design-meadow.palette-electric .download-success-seal {
+    background: #ffe17b;
+    color: #092b58;
+    box-shadow: 0 12px 25px #03245d4d;
+}
+
+/* The comparison gallery uses fixed desktop viewports scaled into its cards. */
+.compare-page {
+    height: 100dvh;
+    overflow-y: auto;
+    background: #f5f3f0;
+    color: #262326;
+    font-family: "Outfit Variable", sans-serif;
+}
+
+.compare-header {
+    max-width: 1620px;
+    margin: 0 auto;
+    padding: 22px 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #d9d4d0;
+}
+
+.compare-brand {
+    color: #262326;
+    font-size: 27px;
+    font-weight: 820;
+    letter-spacing: -0.08em;
+    text-decoration: none;
+}
+
+.compare-brand span {
+    margin-left: 3px;
+    font-family: "Caveat", cursive;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.compare-original,
+.compare-open {
+    color: #262326;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.compare-original:hover,
+.compare-open:hover {
+    text-decoration: underline;
+}
+
+.compare-intro {
+    max-width: 1620px;
+    margin: 0 auto;
+    padding: 50px 38px 36px;
+}
+
+.compare-eyebrow {
+    color: #806e69;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+}
+
+.compare-intro h1 {
+    margin: 13px 0 10px;
+    font-size: clamp(38px, 4.2vw, 64px);
+    font-weight: 740;
+    letter-spacing: -0.065em;
+    line-height: 1;
+}
+
+.compare-intro p {
+    max-width: 650px;
+    margin: 0;
+    color: #665d5b;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.compare-grid {
+    max-width: 1620px;
+    margin: 0 auto;
+    padding: 0 38px 64px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.compare-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #ddd8d3;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #433a3410;
+}
+
+.compare-preview {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1440 / 900;
+    overflow: hidden;
+    background: #eee;
+}
+
+.compare-preview iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1440px;
+    height: 900px;
+    border: 0;
+    pointer-events: none;
+    transform-origin: top left;
+}
+
+.color-compare-page .compare-preview {
+    aspect-ratio: 16 / 9;
+}
+
+.color-compare-page .compare-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.compare-card-info {
+    padding: 23px 25px 24px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px 16px;
+    align-items: center;
+}
+
+.compare-card-title {
+    display: flex;
+    align-items: baseline;
+    gap: 13px;
+}
+
+.compare-number {
+    color: #8c807b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.compare-card-title h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 720;
+    letter-spacing: -0.035em;
+}
+
+.compare-card-title p {
+    margin: 2px 0 0;
+    color: #766d69;
+    font-size: 13px;
+}
+
+.compare-swatches {
+    display: flex;
+    gap: 5px;
+}
+
+.compare-swatches span {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #26232622;
+    border-radius: 50%;
+}
+
+.compare-open {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin: 4px 0 0 26px;
+}
+
+@media (max-width: 900px) {
+    .compare-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .compare-header,
+    .compare-intro {
+        padding-inline: 18px;
+    }
+
+    .compare-intro {
+        padding-top: 38px;
+    }
+
+    .compare-grid {
+        padding-inline: 18px;
+        gap: 20px;
+    }
+
+    .compare-card-info {
+        padding: 18px;
+    }
+}

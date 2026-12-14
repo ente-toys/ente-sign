@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <filter id="paper-grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" seed="11" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .44  0 0 0 0 .37  0 0 0 0 .29  .24 .24 .24 0 -.22"/>
+  </filter>
+  <rect width="180" height="180" filter="url(#paper-grain)"/>
+  <g fill="none" stroke="#79684f" stroke-opacity=".12" stroke-linecap="round">
+    <path d="m14 36 5-2m75 17 4 1m45-34 6-1M31 109l5 1m73 43 6-2m43-36 5 1"/>
+    <path d="m57 67 3-1m70 22 5 1M12 165l4-1m151 9 3-1"/>
+    <path d="m44 19 3 1m21 116 5-1m80 10 4 1M8 78l4 1m112-50 5-2m-22 88 3 1"/>
+    <path d="m71 38 4-1m71 34 3 1M36 146l4-1m47 24 5 1m68-139 3-1"/>
+  </g>
+</svg>
