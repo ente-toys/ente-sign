@@ -1,4 +1,3 @@
-import { isColorPalette } from "@/colorPalettes";
 import DocumentPreview from "@/components/DocumentPreview";
 import InkColorPicker, {
     type SignatureColor,
@@ -6,11 +5,9 @@ import InkColorPicker, {
 import SignaturePad, {
     type DrawnSignatureDetails,
 } from "@/components/SignaturePad";
-import SigningShowcase from "@/components/SigningShowcase";
 import TypedSignature, {
     type TypedSignatureDetails,
 } from "@/components/TypedSignature";
-import { isDesignName } from "@/designs";
 import {
     editablePages,
     exportPDF,
@@ -26,7 +23,6 @@ import {
     type SignatureImage,
 } from "@/pdf";
 import Head from "next/head";
-import { useRouter } from "next/router";
 import {
     useCallback,
     useEffect,
@@ -730,14 +726,6 @@ const LeaveEditorDialog = ({ onClose, onConfirm }: LeaveEditorDialogProps) => {
 };
 
 const Page = () => {
-    const router = useRouter();
-    const designName = isDesignName(router.query.design)
-        ? router.query.design
-        : "meadow";
-    const colorPalette = isColorPalette(router.query.palette)
-        ? router.query.palette
-        : "electric";
-    const isElectric = designName === "meadow" && colorPalette === "electric";
     const pdfInputRef = useRef<HTMLInputElement>(null);
     const signatureInputRef = useRef<HTMLInputElement>(null);
     const signatureToolsRef = useRef<HTMLDialogElement>(null);
@@ -1410,13 +1398,9 @@ const Page = () => {
                 />
             </Head>
             <div
-                className={`site-shell${pdf ? " is-editing" : ""}${designName ? ` design-${designName}` : ""}${designName === "meadow" && colorPalette && colorPalette !== "current" ? ` palette-${colorPalette}` : ""}`}
+                className={`site-shell design-meadow palette-electric${pdf ? " is-editing" : ""}`}
                 onPointerMove={(event) => {
-                    if (
-                        pdf ||
-                        !isElectric ||
-                        event.pointerType !== "mouse"
-                    ) {
+                    if (pdf || event.pointerType !== "mouse") {
                         return;
                     }
                     const bounds = event.currentTarget.getBoundingClientRect();
@@ -1443,7 +1427,7 @@ const Page = () => {
                     }
                 }}
             >
-                {!pdf && isElectric && (
+                {!pdf && (
                     <>
                         <div
                             className="landing-pattern-spotlight"
@@ -1515,13 +1499,9 @@ const Page = () => {
                                         className="landing-upload-icon"
                                         aria-hidden="true"
                                     >
-                                        {isElectric ? (
-                                            <svg viewBox="0 0 24 24" fill="none">
-                                                <path d="M12 16V4m-4.5 4.5L12 4l4.5 4.5M4 16v4h16v-4" />
-                                            </svg>
-                                        ) : (
-                                            "↑"
-                                        )}
+                                        <svg viewBox="0 0 24 24" fill="none">
+                                            <path d="M12 16V4m-4.5 4.5L12 4l4.5 4.5M4 16v4h16v-4" />
+                                        </svg>
                                     </span>
                                     <span className="landing-upload-copy">
                                         <strong>Drop your PDF here</strong>
@@ -1536,32 +1516,29 @@ const Page = () => {
                                         {pdfLoading ? "Opening…" : "Sign a PDF"}
                                     </span>
                                 </button>
-                                {isElectric && (
-                                    <p className="landing-privacy">
-                                        <svg
-                                            viewBox="0 0 24 24"
-                                            fill="none"
-                                            aria-hidden="true"
-                                        >
-                                            <rect
-                                                x="5"
-                                                y="10"
-                                                width="14"
-                                                height="11"
-                                                rx="2"
-                                            />
-                                            <path d="M8 10V7a4 4 0 0 1 8 0v3" />
-                                        </svg>
-                                        Your PDF stays on your device.
-                                    </p>
-                                )}
+                                <p className="landing-privacy">
+                                    <svg
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        aria-hidden="true"
+                                    >
+                                        <rect
+                                            x="5"
+                                            y="10"
+                                            width="14"
+                                            height="11"
+                                            rx="2"
+                                        />
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                                    </svg>
+                                    Your PDF stays on your device.
+                                </p>
                                 {error && (
                                     <div className="error-message" role="alert">
                                         {error}
                                     </div>
                                 )}
                             </section>
-                            {!isElectric && <SigningShowcase />}
                         </div>
                         <footer className="site-footer">
                             <span>Ente Sign · PDF signing in your browser</span>

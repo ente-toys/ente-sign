@@ -15,11 +15,10 @@ import "@fontsource/parisienne/latin-400.css";
 import "@fontsource/petit-formal-script/latin-400.css";
 import "@fontsource/sacramento/latin-400.css";
 import "@fontsource/satisfy/latin-400.css";
-import "@fontsource/space-grotesk/latin-700.css";
 import "@fontsource/zeyada/latin-400.css";
 import type { AppProps } from "next/app";
 import "../styles.css";
-import "../variants.css";
+import "../electric.css";
 
 const App = ({ Component, pageProps }: AppProps) => (
     <Component {...pageProps} />
